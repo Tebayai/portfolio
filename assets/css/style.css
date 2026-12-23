@@ -1005,6 +1005,11 @@ header nav .nav-links .hide {
     height: auto;
   }
 }
+.projects-section .browser-window .browser-content img.contain-shot {
+  object-fit: contain;
+  object-position: center;
+  background: #faf5ef;
+}
 @media (min-width: 426px) {
   .projects-section .browser-window .browser-content {
     align-items: center;

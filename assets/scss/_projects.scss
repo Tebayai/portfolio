@@ -246,6 +246,14 @@
                 }
             }
 
+            // Visuels en paysage (ex. carte Vélin) : affichés en entier,
+            // jamais recadrés ni étirés, même sur mobile.
+            img.contain-shot {
+                object-fit: contain;
+                object-position: center;
+                background: #faf5ef;
+            }
+
             @media(min-width: 426px){
                 align-items: center;
             }
